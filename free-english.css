@@ -1,0 +1,402 @@
+
+@font-face {
+    font-family: 'nasa';
+    src: url('Nasalization_Rg.otf') format('OpenType');
+    font-weight: normal;
+    font-style: normal;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+    width: 100%;
+    background-image: url(space.jpg);
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+    margin-left: auto;
+    margin-right: auto;
+    overflow: hidden;
+}
+
+header {
+
+    height: 100px;
+    width: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: flex-end;
+    justify-content: space-evenly;
+    background-color: white;
+    position: fixed;
+    top: 0px;
+    left: 0px;
+    z-index: 1000;
+}
+
+#logo {
+
+    height: 40%;
+    width: auto;
+    align-self: center;
+    justify-self: center;
+
+}
+
+.app-type {
+
+    background: none;
+    border: none;
+    width: max-content;
+    padding: 1%;
+    font-family: "nasa";
+    color: black;
+    font-size: 1.4rem;
+    text-align: center;
+
+}
+
+a {
+    cursor: pointer;
+    position: relative;
+    z-index: 1000;
+    text-decoration: none;
+}
+
+.container {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    padding-top: 20px;
+    background-image: url(spacee.gif);
+    background-size: 25%;
+    background-repeat: repeat;
+    background-position: center center;
+    position: relative;
+}
+
+.app-type:hover {
+    text-decoration: underline;
+}
+
+#main{
+
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: left;
+    position: relative;
+    margin-left: 10%;
+
+
+}
+
+#moon{
+
+    display: flex;
+    position: absolute;
+    align-items: flex-end;
+    justify-content: right;
+    bottom: 0%;
+    right: 0%;
+
+
+}
+
+.data{
+
+    color: white;
+    font-family: 'nasa';
+}
+
+#content{
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+    height: 75%;
+
+
+}
+
+.buttons{
+
+    background-color: white;
+    width: max-content;
+    height: max-content;
+    color: black;
+    font-family: 'nasa';
+    text-align: center;
+    font-size: 1.5rem;
+    padding: 10px;
+    border: 2px white solid;
+    border-radius: 4px;
+
+
+}
+
+h1{font-size: 4rem;} h5{  font-size: 1rem; margin: 0px;}
+#text{
+
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+    justify-content: center;
+    gap:-5%;
+    height: 20%;
+
+}
+
+#screen-border{
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 50%;
+    height: 50%;
+    background-color: #D9D9D9;
+
+}
+
+#levels,#controls{
+
+    width: 50%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+
+}
+
+label{
+
+    color: white;
+    font-size: 1.5rem;
+    font-family: 'nasa';
+    
+
+}
+
+#screen-1{ display: flex;} #screen-2{ display: none;}
+
+.screens{
+
+    display: flex;
+    flex-direction: column;
+    width: 95%;
+    height: 90%;
+    background-color: #F5F5F5;
+    align-items: center;
+    justify-content: center;
+    color: #454343;
+
+
+}
+
+.screen-data{
+
+    text-align: center;
+
+}
+
+input[type=radio]{
+
+    accent-color: #dfdfdf;
+    width: 30px;
+    height: auto;
+
+}
+
+#planets,#satellite{
+
+    position: absolute;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    bottom: 5%;
+    right: 3%;
+    height: 200px;
+    width: 200px;
+    gap:2%
+
+}
+#planets--{
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    width: max-content;
+     gap:5%
+
+}
+.planets-img,.-img{
+
+    width: 60px;
+    height: auto;
+    animation: float 5s ease-in-out infinite;
+}
+
+#rr{
+     animation: reverse-float 5s ease-in-out infinite;
+}
+
+#nn{animation: float2 5s ease-in-out infinite;}
+
+#satellite{
+
+    bottom: 30%;
+    left: 3%;
+
+}
+
+.-img{
+      width: 75px;
+    height: auto;  
+}
+
+@keyframes float2 {
+    0%, 100% {
+        transform: translateY(0px);
+    }
+    50% {
+        transform: translateY(-10px);
+    }
+}
+
+@keyframes reverse-float {
+    0%, 100% {
+        transform: translateY(-10px);
+    }
+    50% {
+        transform: translateY(0px);
+    }
+}
+
+@keyframes float {
+    0%, 100% {
+        transform: translateY(0px) translateX(0px);
+    }
+    50% {
+        transform: translateY(-10px) translateX(-10px);
+    }
+}
+
+/*====================phones================*/
+@media (max-width: 768px) {
+    header {
+        height: 70px;
+    }
+
+    #logo {
+        height: 32%;
+    }
+
+    .app-type {
+        font-size: 1rem;
+    }
+
+
+    #main {
+        margin-left: 0;
+        justify-content: center;
+        text-align: center;
+    }
+
+    #button{
+
+        margin-bottom: 40px;
+
+    }
+    #content {
+        height: 65%;
+        z-index: 10;
+    }
+
+    #text {
+        align-items: center;
+    }
+
+    #text h1.data {
+        font-size: 2.3rem;
+    }
+
+    #text h5.data {
+        font-size: 0.85rem;
+    }
+
+    #moon img {
+        height: 240px !important;
+    }
+
+
+    .container {
+        gap: 12px;
+        padding-top: 30px;
+        background-size: 60%; 
+    }
+
+    #screen-border {
+        width: 88%;
+        height: 42%;
+    }
+
+    #levels, #controls {
+        width: 88%;
+    }
+
+    label {
+        font-size: 1rem;
+    }
+
+    input[type=radio] {
+        width: 18px;
+    }
+
+
+    h1 {
+        font-size: 2.2rem;
+    }
+
+    h5 {
+        font-size: 0.85rem;
+    }
+
+    .buttons {
+        font-size: 0.85rem;
+        padding: 8px 12px;
+    }
+
+    #planets {
+        bottom: 7%;
+        right: 1%;
+        height: 100px;
+        width: 100px;
+    }
+
+    .planets-img {
+        width: 32px;
+    }
+
+    #satellite {
+        bottom: 80%;
+        left: -40%;
+        height: auto;
+        width: auto;
+    }
+
+    .-img {
+        width: 42px;
+    }
+}

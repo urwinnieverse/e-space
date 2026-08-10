@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>English Space</title>
+    <link rel="stylesheet" href="free-english.css">
+    <link rel="icon" type="image/x-icon" href="E-S.svg">
+    <script src="free-english.js" defer></script>
+</head>
+
+<body>
+
+    <header>
+        <a href="e-a.html" class="app-type">E-A</a>
+        <img src="E-Space.svg" id="logo">
+        <a href="a-e.html" class="app-type">A-E</a>
+
+
+    </header>
+
+    <div class="container">
+
+        <div id="levels"><label>Level:</label>
+            <div>
+                <input type="radio" id="A1" name="level" value="A1">
+                <label for="A1">A1</label>
+            </div>
+            <div>
+                <input type="radio" id="A2" name="level" value="A2">
+                <label for="A2">A2</label>
+            </div>
+            <div>
+                <input type="radio" id="B1" name="level" value="B1">
+                <label for="B1">B1</label>
+            </div>
+            <div>
+                <input type="radio" id="B2" name="level" value="B2">
+                <label for="B2">B2</label>
+            </div>
+        </div>
+        <div id="screen-border">
+            <div id="screen-1" class="screens">
+
+                <h1 id="eng-word" class="screen-data"> Fire </h1>
+
+            </div>
+            <div id="screen-2" class="screens">
+
+                <h1 id="ar-word" class="screen-data"> نار </h1>
+                <h5 id="type" class="screen-data">noun</h5>
+
+            </div>
+        </div>
+        <div id="controls">
+            <button class="buttons" id="speaker">Pronounce</button>
+            <button class="buttons" onclick="switchScreen()">Meaning</button>
+            <button class="buttons" id="shuffle">Shuffle</button>
+        </div>
+
+        <div id="planets">
+            <div id="planets--">
+                <img src="planet-1.png" class="planets-img">
+                <img src="planet-2.png" id="rr" class="planets-img">
+            </div>
+            <img src="planet-3.png" id="nn" class="planets-img">
+
+        </div>
+
+        <div id="satellite">
+            <img src="satellite.png" class="-img">
+        </div>
+
+
+    </div>
+
+</body>
+
+</html>
